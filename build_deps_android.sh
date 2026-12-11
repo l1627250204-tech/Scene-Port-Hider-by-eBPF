@@ -191,7 +191,7 @@ fi
 if [[ ! -f "$PREFIX/lib/libbpf.a" ]]; then
     echo "==> Building libbpf"
     if [[ ! -d libbpf ]]; then
-        git clone --depth 1 https://github.com/libbpf/libbpf.git
+        git clone --depth 1 --branch v1.8.0 https://github.com/libbpf/libbpf.git
     fi
     (
         cd libbpf/src
